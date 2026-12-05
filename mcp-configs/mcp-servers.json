@@ -1,5 +1,9 @@
 {
   "mcpServers": {
+    "databox": {
+      "type": "http",
+      "url": "https://mcp.databox.com/mcp"
+    },
     "jira": {
       "command": "uvx",
       "args": ["mcp-atlassian==0.21.0"],
